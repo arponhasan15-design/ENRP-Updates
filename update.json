@@ -1,8 +1,9 @@
+
 {
-  "versionCode": 506237,
-  "versionName": "0.1.506237",
+  "versionCode": 506353,
+  "versionName": "0.1.506353",
   "apkUrl": "https://github.com/arponhasan15-design/ENRP-Updates/releases/latest/download/ENRP.apk",
-  "sha256": "058f44f751d3b6410e44fd71e3c8c87d991e0d842f4c3a79d26954b55c67af57",
+  "sha256": "003305e0942f99b0a75666cfd91d424469a9a34347a0671d6cd14ea60433513f",
   "mandatory": true,
   "changelog": [
     "New ENRP Update",
