@@ -1,0 +1,12 @@
+
+{
+  "versionCode": 504115,
+  "versionName": "0.1.504115",
+  "apkUrl": "https://github.com/arponhasan15-design/ENRP-Updates/releases/latest/download/ENRP.apk",
+  "mandatory": true,
+  "changelog": [
+    "New ENRP Update",
+    "Bug fixes",
+    "Performance improvements"
+  ]
+}
